@@ -8,7 +8,8 @@
   <link rel="canonical" href="https://urgentechamada.com.br/para-leitores.html">
   <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles/readers.css">
-  <link rel="stylesheet" href="./styles/readers-nav.css?v=3">
+  <link rel="stylesheet" href="./styles/readers-nav.css?v=4">
+  <script src="./scripts/mobile-nav.js" defer></script>
   <script src="./scripts/readers-config.js?v=2" defer></script>
   <script src="./scripts/readers.js" defer></script>
   <script src="./scripts/reading-order.js" defer></script>
@@ -19,7 +20,8 @@
   <a class="skip-link" href="#conteudo">Ir ao conteúdo</a>
   <header class="official-nav">
     <a class="official-brand" href="./index.html"><img class="d4-mark" src="./assets/d4-symbol-master-v1.svg" width="20" height="30" alt=""><span class="brand-title"><strong>URGENTE!</strong><span class="brand-subtitle"> · CHAMADA DE EMERGÊNCIA PARA O FIM DO MUNDO</span></span></a>
-    <nav class="official-links" aria-label="Navegação principal">
+    <button class="official-menu-toggle" type="button" aria-expanded="false" aria-controls="official-menu" aria-label="Abrir menu" hidden><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M3 5h20M3 13h20M3 21h20"/></svg></button>
+    <nav id="official-menu" class="official-links" aria-label="Navegação principal">
       <a class="official-nav-cta" data-reading-cta href="./capitulo-01.html">Ler o livro</a>
       <a class="official-reader-link" href="./para-leitores.html" aria-current="page">Para leitores</a>
       <a class="official-button official-buy-cta" href="./comprar.html">Comprar impresso</a>
