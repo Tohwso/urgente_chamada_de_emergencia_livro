@@ -16,7 +16,7 @@
 .purchase-store p{margin:0;font-size:13px}
 .purchase-store .purchase-available{color:var(--o-cyan)}
 #p1-official-baseline .purchase-store .official-button{gap:7px;letter-spacing:0;text-transform:none;font-size:13px;padding:10px 20px}
-.purchase-coming{min-width:144px;border:1px solid var(--o-muted);border-radius:999px;padding:7px 20px;text-align:center;color:var(--o-muted);font-size:13px}
+.purchase-store-links{display:grid;gap:10px;min-width:0}
 .purchase-note{margin:10px 0 0;font-size:12px}
 .purchase-reading{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:28px 0;margin-bottom:28px}
 .purchase-reading h2{margin:0 0 4px;font-size:clamp(24px,2.5vw,32px)}
@@ -24,5 +24,5 @@
 .purchase-reading a{display:inline-flex;align-items:center;gap:12px;min-height:44px;max-width:100%;font-size:18px;text-decoration:none}
 .purchase-reading a:hover{text-decoration:underline}
 .purchase-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media(max-width:900px){.purchase-grid{gap:24px}.purchase-store{align-items:flex-start;flex-direction:column;gap:12px}.purchase-store .official-button,.purchase-coming{width:100%}}
+@media(max-width:900px){.purchase-grid{gap:24px}.purchase-store{align-items:flex-start;flex-direction:column;gap:12px}.purchase-store .official-button,.purchase-store-links{width:100%}}
 @media(max-width:700px){.purchase-main{width:calc(100% - 40px)}.purchase-grid{grid-template-columns:minmax(0,1fr);gap:16px;padding-bottom:32px}.purchase-cover{max-width:240px}.purchase-copy h1{font-size:clamp(34px,7vw,46px)}.purchase-description{font-size:16px}.purchase-reading{align-items:flex-start;flex-direction:column;gap:16px}.purchase-reading a{font-size:16px}}
