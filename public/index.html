@@ -110,7 +110,11 @@
     }
     @container p1-home (max-width:600px){
       #p1-official-baseline .official-hero-grid,#p1-official-baseline .official-inner,#p1-official-baseline .official-footer{width:calc(100% - 40px)}
-      #p1-official-baseline .official-hero-grid{padding-block:44px 64px}
+      #p1-official-baseline .official-hero-grid{padding-block:44px 64px;gap:26px}
+      #p1-official-baseline .official-hero-copy{display:contents}
+      #p1-official-baseline .official-hero .book-stage{order:1;margin-top:18px}
+      #p1-official-baseline .official-hero .official-actions{order:2;margin-top:18px}
+      #p1-official-baseline .official-hero-buy{display:none}
       #p1-official-baseline .official-hero .official-heading{font-size:clamp(32px,7.8cqi,44px)}
       #p1-official-baseline .official-section-head .official-heading{font-size:clamp(30px,7.2cqi,42px)}
       #p1-official-baseline .official-section{padding-block:min(var(--o-section-pad),68px)}
@@ -150,7 +154,7 @@
 
           <h1 class="official-heading">A humanidade resolveu tudo. <em>Talvez esse tenha sido o problema.</em></h1>
           <p class="official-copy">Uma ficção científica sobre inteligência artificial, um futuro sem escassez e o desconforto de viver num mundo perfeito. Leia gratuitamente, sem cadastro.</p>
-          <div class="official-actions"><a class="official-cta" data-reading-cta href="./capitulo-01.html">Iniciar Leitura →</a><a class="official-cta" href="./comprar.html">Comprar impresso</a></div>
+          <div class="official-actions"><a class="official-cta" data-reading-cta href="./capitulo-01.html">Iniciar Leitura →</a><a class="official-cta official-hero-buy" href="./comprar.html">Comprar impresso</a></div>
         </div>
         <figure class="book-stage" aria-label="Mockup oficial do livro">
           <div class="book-frame"><img src="./assets/book-cutout.webp" width="1122" height="1402" alt="Edição de Urgente!, com capa e lombada visíveis, sobre fundo escuro"></div>
